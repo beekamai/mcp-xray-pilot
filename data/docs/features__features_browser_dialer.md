@@ -4,7 +4,7 @@ source_url: https://raw.githubusercontent.com/XTLS/Xray-docs-next/main/docs/en/c
 title: Browser Dialer
 category: features
 slug: features/browser_dialer
-fetched_at: 2026-05-04T18:42:46.683Z
+fetched_at: 2026-11-30T18:57:29.267Z
 ---
 # Browser Dialer
 
@@ -32,7 +32,7 @@ However, the current Browser Dialer has the following drawbacks:
    - On Windows: `set XRAY_BROWSER_DIALER=127.0.0.1:8080`
    - On Linux: `XRAY_BROWSER_DIALER=127.0.0.1:8080 ./xray -c config.json`
 3. Ensure the browser connects directly (or configure the routing so that the server address is sent directly via `freedom`). Open the page `localhost:8080`. You can also use `F12` to check `Console` and `Network`.
-4. Browsers limit the number of outbound connections, so it is recommended to enable `Mux.Cool`.
+4. Browsers limit the number of outgoing connections, so it is recommended to enable Multiplex on VMess or VLESS outbounds.
 
 ## Internal Communication Mechanism
 
@@ -59,3 +59,4 @@ Based on browser requirements, the following adjustments were made to the early 
 [XHTTP](https://github.com/XTLS/Xray-core/discussions/4113) itself supports QUIC. If you want to use the browser's own QUIC network stack, Chrome users can configure it in `chrome://flags`. Other browsers also have relevant options.
 
 In principle, `tlsSettings` items will be ignored, and the HTTP version used will be determined entirely by the browser.
+
